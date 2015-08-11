@@ -43,3 +43,7 @@ For the first time it will run several migrations, as you can see:
     Executed migration: 20140822085031-add-playlist-and-segments-to-jobs.js
     Executed migration: 20140822085031-add-playlist-and-segments-to-jobs.js
     23 Apr 00:15:31 - Started server on interface 127.0.0.1 port 8080 with pid 2784.
+
+## Troubleshoting
+
+If you got exception: ```Could not write job 15993d59057a8cfeec1bdf2b79f0d3e46e9fa9ac to the database.``` please recreate your database (current workaround), see [#3247](https://github.com/sequelize/sequelize/issues/3247)
