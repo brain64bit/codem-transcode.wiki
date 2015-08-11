@@ -46,4 +46,6 @@ For the first time it will run several migrations, as you can see:
 
 ## Troubleshoting
 
-If you got exception: ```Could not write job 15993d59057a8cfeec1bdf2b79f0d3e46e9fa9ac to the database.``` please recreate your database (current workaround), see [#3247](https://github.com/sequelize/sequelize/issues/3247)
+If you got exception: 
+```Could not write job 15993d59057a8cfeec1bdf2b79f0d3e46e9fa9ac to the database.``` 
+please recreate your database (current workaround), see [#3247](https://github.com/sequelize/sequelize/issues/3247)
